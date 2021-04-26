@@ -1,0 +1,3 @@
+This game will consist of 9 different holes, each with its on layout. The controls will be on the right side with the game key. Next to the hole there will be a vertical gauge that will measure the amount of power being put it. The reset button will be underneath the game and the start button will be on the game.
+
+![](file:///Users/terrythind/Desktop/Screen%20Shot%202021-04-26%20at%201.55.02%20PM.png)
