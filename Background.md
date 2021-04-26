@@ -1,0 +1,5 @@
+Disc Golf Pro Tour is a top-down disc golf game. Players will be placed on one side of the screen with the basket on the other. The players goal is to throw the disc into the basket. It will start off relatively easy and work its way to something more difficult on later holes. The players mouse will have a dotted-line leading to where their mouse cursor is and will have to click-down and then release to generate power for their throw. 
+
+Throughout the game there will be different obstacles like trees that black the disc, water which slows down the disc, and wind which affects the discs flight. Players will need to avoid and use these obstacles to get their disc into the basket. 
+
+After 9 holes, the total attempts on each hole will be recorded and posted into a scoreboard that is ordered with the players who had the lowest attempts on top. There will be music and a mute button. Instructions will be on the side. 
